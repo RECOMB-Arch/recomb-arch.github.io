@@ -110,6 +110,7 @@ twitterFeed: " https://twitter.com/recombarch"
 # Footer
 socialLinks:
  - {link: "https://twitter.com/recombarch", icon: "twitter"}
+ - {link: "https://bsky.app/profile/recombarch.bsky.social", icon: "bluesky"}
  - {link: "https://www.youtube.com/@recomb-arch", icon: "youtube"}
  - {link: "https://www.linkedin.com/groups/16421006", icon: "linkedin"}
 
